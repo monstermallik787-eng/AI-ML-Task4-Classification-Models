@@ -1,0 +1,87 @@
+1. Introduction
+
+Machine Learning algorithms are broadly divided into regression and classification techniques. Regression is used to predict continuous numerical values, whereas classification is used to predict categorical labels. Classification plays an important role in applications such as medical diagnosis, spam detection, fraud detection, and customer churn prediction.
+
+In this project, Logistic Regression was implemented as a binary classification model. The model was evaluated using several performance metrics to gain a comprehensive understanding of classification performance beyond simple accuracy.
+
+2. Dataset Description
+
+The Breast Cancer Wisconsin dataset available in the scikit-learn library was used for this project. The dataset contains medical measurements obtained from breast cancer examinations and is commonly used for binary classification problems.
+
+The dataset consists of multiple numerical features representing different characteristics of cell nuclei. The target variable contains two classes corresponding to benign and malignant tumors.
+
+The dataset was divided into training and testing subsets to evaluate the model's predictive capability on unseen data.
+
+3. Methodology
+
+The project was completed using the following steps:
+
+Data loading and preprocessing.
+Splitting the dataset into training and testing sets.
+Training a Logistic Regression classifier.
+Generating predictions on the testing dataset.
+Evaluating model performance using classification metrics.
+Plotting the ROC Curve and calculating the AUC Score.
+Comparing Logistic Regression with a Decision Tree Classifier.
+Handling class imbalance using class weighting techniques.
+4. Logistic Regression
+
+Logistic Regression is a supervised machine learning algorithm used primarily for binary classification tasks. Unlike linear regression, Logistic Regression predicts probabilities that are transformed into class labels through a sigmoid function.
+
+The model estimates the likelihood that a given observation belongs to a particular class and assigns the most probable category as the prediction.
+
+Advantages of Logistic Regression include:
+
+Simple and easy to interpret.
+Computationally efficient.
+Suitable for binary classification problems.
+Produces probability estimates for predictions.
+5. Performance Evaluation
+
+Model performance was evaluated using several classification metrics.
+
+Accuracy
+
+Accuracy represents the proportion of correctly classified observations among the total observations.
+
+The model achieved an accuracy of approximately 95.6%, indicating excellent classification performance.
+
+Precision
+
+Precision measures the percentage of positive predictions that are actually correct. High precision indicates a low number of false positive predictions.
+
+Recall
+
+Recall measures the percentage of actual positive instances that are correctly identified by the model. High recall indicates a low number of false negatives.
+
+F1-Score
+
+The F1-Score combines Precision and Recall into a single metric and is particularly useful when evaluating imbalanced datasets.
+
+6. ROC Curve and AUC Score
+
+The Receiver Operating Characteristic (ROC) Curve is used to evaluate the performance of a classification model across different classification thresholds.
+
+The Area Under the Curve (AUC) provides a numerical summary of the ROC Curve. An AUC value close to 1 indicates excellent classification performance and strong discrimination between classes.
+
+The ROC analysis demonstrated that the Logistic Regression model effectively distinguishes between positive and negative classes.
+
+7. Model Comparison
+
+To evaluate alternative classification techniques, a Decision Tree Classifier was trained and compared with Logistic Regression.
+
+8. Handling Imbalanced Data
+
+Class imbalance occurs when one class contains significantly more observations than another. In such situations, accuracy alone may provide misleading results because the model may favor the majority class.
+
+To address this issue, class weighting techniques were applied using the class_weight='balanced' parameter in Logistic Regression. This approach increases the importance of minority class observations during model training and improves overall classification fairness.
+
+Handling imbalanced data is an essential skill in real-world machine learning applications where unequal class distributions are common.
+
+9. Conclusion
+
+This project successfully demonstrated the implementation of classification techniques using Logistic Regression. The model achieved high predictive performance and was evaluated using multiple classification metrics including Accuracy, Precision, Recall, F1-Score, Confusion Matrix, ROC Curve, and AUC Score.
+
+The project also explored class imbalance and techniques to address it through class weighting. A comparison with the Decision Tree Classifier further highlighted the strengths of Logistic Regression for binary classification tasks.
+
+Overall, the study provided practical experience in model training, evaluation, interpretation of classification metrics, and model selection for machine learning applications.
